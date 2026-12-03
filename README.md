@@ -40,3 +40,7 @@ Reload the config (`ctrl+shift+,` on Linux, `cmd+shift+,` on macOS) or restart G
 | Rose      | `#ff6ac1` | `#c2288a` |
 | Glacier   | `#4de8e0` | `#087a75` |
 | Amethyst  | `#b48cff` | `#7c4ddb` |
+
+## License
+
+[MIT](LICENSE)
